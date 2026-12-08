@@ -1,5 +1,7 @@
 # Visual Style Catalog
 
+For portrait Xiaohongshu covers, use the separate [numbered Xiaohongshu catalog](https://github.com/Danielhan626/daniel-x-workflow/blob/main/skills/daniel-xhs-styles/references/style-index.md).
+
 These are composition directions, not bundled fonts, images or HTML component libraries. Apply `x-cover-standard.md` first. A named visual style does not override the current native X body profile.
 
 | Style | Direction | Suitable content |

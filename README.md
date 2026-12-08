@@ -4,9 +4,17 @@
 
 把 Markdown 笔记整理成适合 X 阅读的帖子、串推和 Articles。
 
-包含一套可安装的 AI skill，以及一个本地 Markdown 排版工具。**默认保留关键词下划线、引用和加粗，不添加背景高亮或自定义文字颜色。** 原来的完整设计版独立保留，平台规则变化时可以切换。
+包含可独立安装的 X 与小红书技能，以及一个本地 Markdown 排版工具。**X 排版默认保留关键词下划线、引用和加粗，不添加背景高亮或自定义文字颜色。** 原来的完整设计版独立保留，平台规则变化时可以切换。
 
 This repository includes an agent skill and a local Markdown-to-rich-text renderer. It does not log in to X or publish automatically.
+
+## 小红书风格库
+
+[小红书视觉风格目录](skills/daniel-xhs-styles/references/style-index.md)包括 8 个摄影场景和 15 个既有视觉风格的竖版适配。可按编号选款，例如「用 XHS-P02 雨天做首图」。
+
+```bash
+npx skills add Danielhan626/daniel-x-workflow --skill daniel-xhs-styles
+```
 
 ## 安装 Skill
 

@@ -1,0 +1,4 @@
+interface:
+  display_name: "小红书风格库"
+  short_description: "按编号选用摄影场景、编辑排版、电影叙事与方法图解，制作小红书竖版封面和图文组。"
+  default_prompt: "用 $daniel-xhs-styles 选一款编号风格，为这篇笔记做 3:4 首图。"

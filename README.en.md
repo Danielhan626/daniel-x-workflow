@@ -4,9 +4,13 @@
 
 Turn Markdown notes into readable X posts, threads and Articles.
 
-This project includes an installable AI skill and a local Markdown-to-rich-text renderer. **The default X profile preserves keyword underlines, quotations and bold text, without background highlights or custom text colors.** A separate full-design profile retains those visual effects, and the earlier bold-only profile remains available as a fallback.
+This project includes separate installable skills for X and Xiaohongshu, and a local Markdown-to-rich-text renderer. **The default X profile preserves keyword underlines, quotations and bold text, without background highlights or custom text colors.** A separate full-design profile retains those visual effects, and the earlier bold-only profile remains available as a fallback.
 
 The renderer does not sign in to X, generate images, or publish automatically.
+
+## Xiaohongshu Style Library
+
+The [numbered Xiaohongshu catalog](skills/daniel-xhs-styles/references/style-index.md) includes eight photographic directions and fifteen portrait adaptations of existing styles. Install it on its own with `npx skills add Danielhan626/daniel-x-workflow --skill daniel-xhs-styles`.
 
 ## Install The Skill
 
