@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "purpose": "production",
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "duration": 60,
+  "source": {"file": "source.mp4", "sha256": null, "duration": null},
+  "beats": [
+    {"id":"hook","type":"live","duration":9,"source_range":[0,9],"evidence":"Replace placeholder with verified first event and score."},
+    {"id":"look","type":"freeze","duration":4,"source_time":0,"evidence":"Replace source frame/coordinates with only visible evidence.","marks":[]},
+    {"id":"replay","type":"replay","duration":6,"source_range":[0,5],"evidence":"Replace with the same real previously verified action; duration ratio controls slow motion."},
+    {"id":"second","type":"live","duration":8,"source_range":[0,8],"evidence":"Replace with a contrasting point and checked player ends."},
+    {"id":"apply","type":"live","duration":6,"source_range":[0,6],"evidence":"Replace with a second example of the same question."},
+    {"id":"read","type":"freeze","duration":4,"source_time":0,"evidence":"Replace with visible balance or split-step direction; omit if not proven.","marks":[]},
+    {"id":"change","type":"live","duration":4,"source_range":[0,4],"evidence":"Replace with verifiable change in the score or shot setup."},
+    {"id":"finish","type":"live","duration":11,"source_range":[0,11],"evidence":"Replace with factual result and score, not a winner unless observed/reported."},
+    {"id":"cue","type":"live","duration":8,"source_range":[0,8],"evidence":"Replace with real exit image and practice cue."}
+  ],
+  "narration":[{"file":"voice-local.wav","at":0.3,"source_in":0,"duration":4,"gain_db":0}],
+  "court_audio":[]
+}

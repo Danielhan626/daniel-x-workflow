@@ -1,0 +1,4 @@
+interface:
+  display_name: "网球实拍技术拆解"
+  short_description: "从真实比赛录像拆解技术并制作普通话解说"
+  default_prompt: "用 $tennis-technical-recap 从我提供的比赛原片制作约60秒中文技术解说；核对比分、换边和关键动作，再给我可下载成片与证据时码。"
